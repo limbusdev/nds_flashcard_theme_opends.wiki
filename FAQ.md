@@ -6,13 +6,13 @@
 
 **Q:** Is card X supported?
 
-**A:** Have a look at the main README.md file. There is a table of currently supported devices.
+**A:** Have a look [here](https://github.com/gembutterfly/nds_flashcard_theme_opends#supported-devices). There is a table of currently supported devices.
 
 --------------------------------------------------------------
 
 **Q:** How do I install the openDS skin in my card / OS?
 
-**A:** The main README.md file contains download links. Choose the right one, unpack the downloaded file and have a look into the included INSTALL.md file. You'll find detailed information there.
+**A:** Here are the [download links](https://github.com/gembutterfly/nds_flashcard_theme_opends#supported-devices). Choose the right one, unpack the downloaded file and have a look into the included INSTALL.md file. You'll find detailed information there.
 
 --------------------------------------------------------------
 
