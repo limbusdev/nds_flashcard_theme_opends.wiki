@@ -1,0 +1,1 @@
+There is no specific Acekard theme right now. As far as I know Acekard and Wood themes are compatible. Please try the [[Wood]] skin.
