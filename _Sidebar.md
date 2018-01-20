@@ -1,8 +1,9 @@
-[[FAQ]]
-
-Devices / OS
-
-* [[SuperCard]]
-* [[R4]]
-* [[Wood]]
-* [[YSMenu]]
+* [[FAQ]]
+* Supported Devices
+  + [[SuperCard]]
+  + [[R4]]
+  + [[YSMenu]]
+  + [[Wood]]
+  + [[Acekard]]
+* Graphics
+  + [[Create your own graphics]]
