@@ -14,10 +14,9 @@ They are placed under **SD-Card://TTMenu/**.
 
 |![](https://github.com/gembutterfly/nds_flashcard_theme_opends/raw/master/screenshots/screenshot_ysmenu.png)|
 |-|
-|**[Download](https://github.com/gembutterfly/nds_flashcard_theme_opends/raw/master/downloads/openDS_for_ysmenu.zip
+|**[Download](https://github.com/gembutterfly/nds_flashcard_theme_opends/raw/master/downloads/openDS_for_ysmenu.zip)**|
 
 ## Create graphics
-
 
 ***File** > **Export** > **Windows-Bitmap** > **Advanced Options** > **24 Bit** > **R8 G8 B8** > **Compatibility Options** > **Don't write Color Space Information***
 
