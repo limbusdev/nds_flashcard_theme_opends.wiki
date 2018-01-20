@@ -4,7 +4,7 @@ openDS is an open source flashcard theme / skin for cartridges that enable playi
 
 # Content
 
-* [[Create Graphics]]
+* [[Create your own graphics]]
 
 # Supported Devices
 
