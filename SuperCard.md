@@ -26,4 +26,4 @@ The DSTWO skin consists of two parts. The left one is for the plugin menu, which
 
 ## Create graphics
 
-Have a look at [[Create your own graphics]]
+Have a look at [[Create your own graphics]].
