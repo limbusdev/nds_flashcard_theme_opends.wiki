@@ -2,6 +2,10 @@
 
 openDS is an open source flashcard theme / skin for cartridges that enable playing homebrew on the NDS, 2DS and 3DS.
 
+# Content
+
+* [[Create Graphics]]
+
 # Supported Devices
 
 |SuperCard DSONE|SuperCard DSTWO|DSTWO Plugin-Menu|Wood / R4i 3DS Gold Plus|YSMenu|
