@@ -2,13 +2,13 @@ One of the oldest cards around.
 
 # SuperCard DSONE
 
-|https://github.com/gembutterfly/nds_flashcard_theme_opends/raw/master/screenshots/screenshot_dsone.png|
+|![](https://github.com/gembutterfly/nds_flashcard_theme_opends/raw/master/screenshots/screenshot_dsone.png)|
 |-|
 |[Download](https://github.com/gembutterfly/nds_flashcard_theme_opends/raw/master/downloads/openDS_for_supercard_dsone.zip)|
 
 # SuperCard DSONEi
 
-|https://github.com/gembutterfly/nds_flashcard_theme_opends/raw/master/screenshots/screenshot_dsone.png|
+|![](https://github.com/gembutterfly/nds_flashcard_theme_opends/raw/master/screenshots/screenshot_dsone.png)|
 |-|
 |[Download](https://github.com/gembutterfly/nds_flashcard_theme_opends/raw/master/downloads/openDS_for_supercard_dsone.zip)|
 
