@@ -21,3 +21,9 @@ The DSTWO skin consists of two parts. The left one is for the plugin menu, which
 |![Screenshot DSTWO Plugin Menu](https://github.com/gembutterfly/nds_flashcard_theme_opends/raw/master/screenshots/screenshot_dstwo_plugin.png)|![Screenshot DSTWO EOS](https://github.com/gembutterfly/nds_flashcard_theme_opends/raw/master/screenshots/screenshot_dstwo.png)|
 
 [Download](https://github.com/gembutterfly/nds_flashcard_theme_opends/raw/master/downloads/openDS_for_supercard_dsone.zip)
+
+# Theme / Skin
+
+## Create graphics
+
+Have a look at [[Create your own graphics]]
