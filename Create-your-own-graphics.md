@@ -1,6 +1,4 @@
-# How to make your own graphics
-
-## For SuperCards and Wood
+# For SuperCards and Wood
 
 Note down the dimensions of the graphic, you want to design. Design it with GIMP or Inkscape. Export it to PNG. Open it with GIMP and export it to a 16 Bit Windows-Bitmap with:
 
@@ -8,7 +6,7 @@ Note down the dimensions of the graphic, you want to design. Design it with GIMP
 
 This leads to far better quality then the 16 bit conversions of the various skin editors.
 
-## For YSMenu
+# For YSMenu
 
 ***File** > **Export** > **Windows-Bitmap** > **Advanced Options** > **24 Bit** > **R8 G8 B8** > **Compatibility Options** > **Don't write Color Space Information***
 
