@@ -1,6 +1,6 @@
 **Q:** Are there any restrictions for using openDS skins or the source code?
 
-**A:** Not many. You are not allowed to use openDS skins with games, you do not own. Buy them first. Anything else is covered by the CC-BY-4.0 license. You can use the source however you want, but you must give credit, by naming the original author somewhere.
+**A:** Not many. You are not allowed to use openDS skins with games, you do not own. Buy them first. Anything else is covered by the CC-BY-4.0 license. You can use the source however you want, but you must give credit, by naming the original author somewhere. More information [here](https://github.com/gembutterfly/nds_flashcard_theme_opends#copyright).
 
 --------------------------------------------------------------
 
