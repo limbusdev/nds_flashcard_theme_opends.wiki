@@ -8,4 +8,4 @@ This leads to far better quality then the 16 bit conversions of the various skin
 
 # For YSMenu
 
-See [[YSMenu#Create graphics]]
+See [[YSMenu|YSMenu#Create graphics]]
