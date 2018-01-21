@@ -1,5 +1,5 @@
 * [[FAQ]]
-* Supported Devices
+* Device / OS
   + [[SuperCard]]
   + [[R4]]
   + [[YSMenu]]
